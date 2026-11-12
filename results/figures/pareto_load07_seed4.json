@@ -1,0 +1,425 @@
+[
+ {
+  "seed": 4,
+  "policy": "carbon_greedy",
+  "co2_t": 2067.574,
+  "co2_kg_per_task": 58.84,
+  "dvr": 0.0021,
+  "low_carbon_share": 0.441,
+  "util_std": 0.103,
+  "assigned": [
+   15489,
+   11094,
+   8555
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m2_r1.0",
+  "slack_margin_h": 2,
+  "ci_ratio": 1.0,
+  "co2_t": 1878.708,
+  "co2_kg_per_task": 56.71,
+  "dvr": 0.0593,
+  "low_carbon_share": 0.409,
+  "util_std": 0.104,
+  "assigned": [
+   13546,
+   10295,
+   9285
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m2_r1.05",
+  "slack_margin_h": 2,
+  "ci_ratio": 1.05,
+  "co2_t": 1961.532,
+  "co2_kg_per_task": 58.79,
+  "dvr": 0.0525,
+  "low_carbon_share": 0.38,
+  "util_std": 0.067,
+  "assigned": [
+   12683,
+   10201,
+   10479
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m2_r1.1",
+  "slack_margin_h": 2,
+  "ci_ratio": 1.1,
+  "co2_t": 2039.183,
+  "co2_kg_per_task": 59.49,
+  "dvr": 0.0266,
+  "low_carbon_share": 0.378,
+  "util_std": 0.057,
+  "assigned": [
+   12943,
+   10935,
+   10400
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m2_r1.2",
+  "slack_margin_h": 2,
+  "ci_ratio": 1.2,
+  "co2_t": 2064.206,
+  "co2_kg_per_task": 58.93,
+  "dvr": 0.0053,
+  "low_carbon_share": 0.42,
+  "util_std": 0.094,
+  "assigned": [
+   14718,
+   11364,
+   8945
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m3_r1.0",
+  "slack_margin_h": 3,
+  "ci_ratio": 1.0,
+  "co2_t": 1919.604,
+  "co2_kg_per_task": 57.3,
+  "dvr": 0.0486,
+  "low_carbon_share": 0.391,
+  "util_std": 0.097,
+  "assigned": [
+   13111,
+   10792,
+   9599
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m3_r1.05",
+  "slack_margin_h": 3,
+  "ci_ratio": 1.05,
+  "co2_t": 1990.642,
+  "co2_kg_per_task": 58.81,
+  "dvr": 0.0388,
+  "low_carbon_share": 0.388,
+  "util_std": 0.068,
+  "assigned": [
+   13135,
+   10556,
+   10155
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m3_r1.1",
+  "slack_margin_h": 3,
+  "ci_ratio": 1.1,
+  "co2_t": 2053.504,
+  "co2_kg_per_task": 59.48,
+  "dvr": 0.0195,
+  "low_carbon_share": 0.38,
+  "util_std": 0.059,
+  "assigned": [
+   13116,
+   11024,
+   10385
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m3_r1.2",
+  "slack_margin_h": 3,
+  "ci_ratio": 1.2,
+  "co2_t": 2066.866,
+  "co2_kg_per_task": 58.95,
+  "dvr": 0.0043,
+  "low_carbon_share": 0.421,
+  "util_std": 0.093,
+  "assigned": [
+   14767,
+   11471,
+   8825
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m4_r1.0",
+  "slack_margin_h": 4,
+  "ci_ratio": 1.0,
+  "co2_t": 1952.963,
+  "co2_kg_per_task": 57.85,
+  "dvr": 0.0413,
+  "low_carbon_share": 0.407,
+  "util_std": 0.093,
+  "assigned": [
+   13755,
+   10575,
+   9429
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m4_r1.05",
+  "slack_margin_h": 4,
+  "ci_ratio": 1.05,
+  "co2_t": 2008.522,
+  "co2_kg_per_task": 58.83,
+  "dvr": 0.0304,
+  "low_carbon_share": 0.389,
+  "util_std": 0.069,
+  "assigned": [
+   13266,
+   10443,
+   10434
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m4_r1.1",
+  "slack_margin_h": 4,
+  "ci_ratio": 1.1,
+  "co2_t": 2068.497,
+  "co2_kg_per_task": 59.59,
+  "dvr": 0.0143,
+  "low_carbon_share": 0.385,
+  "util_std": 0.061,
+  "assigned": [
+   13359,
+   10821,
+   10531
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m4_r1.2",
+  "slack_margin_h": 4,
+  "ci_ratio": 1.2,
+  "co2_t": 2068.316,
+  "co2_kg_per_task": 58.93,
+  "dvr": 0.0034,
+  "low_carbon_share": 0.425,
+  "util_std": 0.094,
+  "assigned": [
+   14917,
+   11466,
+   8712
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m6_r1.0",
+  "slack_margin_h": 6,
+  "ci_ratio": 1.0,
+  "co2_t": 1992.65,
+  "co2_kg_per_task": 58.3,
+  "dvr": 0.0294,
+  "low_carbon_share": 0.4,
+  "util_std": 0.087,
+  "assigned": [
+   13655,
+   10611,
+   9913
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m6_r1.05",
+  "slack_margin_h": 6,
+  "ci_ratio": 1.05,
+  "co2_t": 2037.289,
+  "co2_kg_per_task": 58.96,
+  "dvr": 0.0188,
+  "low_carbon_share": 0.386,
+  "util_std": 0.072,
+  "assigned": [
+   13330,
+   10748,
+   10474
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m6_r1.1",
+  "slack_margin_h": 6,
+  "ci_ratio": 1.1,
+  "co2_t": 2073.934,
+  "co2_kg_per_task": 59.36,
+  "dvr": 0.0079,
+  "low_carbon_share": 0.398,
+  "util_std": 0.07,
+  "assigned": [
+   13921,
+   11150,
+   9865
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m6_r1.2",
+  "slack_margin_h": 6,
+  "ci_ratio": 1.2,
+  "co2_t": 2071.02,
+  "co2_kg_per_task": 58.96,
+  "dvr": 0.0026,
+  "low_carbon_share": 0.427,
+  "util_std": 0.096,
+  "assigned": [
+   14986,
+   11429,
+   8708
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m8_r1.0",
+  "slack_margin_h": 8,
+  "ci_ratio": 1.0,
+  "co2_t": 2016.269,
+  "co2_kg_per_task": 58.49,
+  "dvr": 0.021,
+  "low_carbon_share": 0.406,
+  "util_std": 0.086,
+  "assigned": [
+   13987,
+   10408,
+   10079
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m8_r1.05",
+  "slack_margin_h": 8,
+  "ci_ratio": 1.05,
+  "co2_t": 2052.714,
+  "co2_kg_per_task": 58.99,
+  "dvr": 0.0117,
+  "low_carbon_share": 0.398,
+  "util_std": 0.075,
+  "assigned": [
+   13836,
+   10576,
+   10388
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m8_r1.1",
+  "slack_margin_h": 8,
+  "ci_ratio": 1.1,
+  "co2_t": 2068.055,
+  "co2_kg_per_task": 59.07,
+  "dvr": 0.0057,
+  "low_carbon_share": 0.407,
+  "util_std": 0.081,
+  "assigned": [
+   14254,
+   11172,
+   9587
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m8_r1.2",
+  "slack_margin_h": 8,
+  "ci_ratio": 1.2,
+  "co2_t": 2072.071,
+  "co2_kg_per_task": 58.97,
+  "dvr": 0.0022,
+  "low_carbon_share": 0.43,
+  "util_std": 0.099,
+  "assigned": [
+   15103,
+   11295,
+   8738
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m12_r1.0",
+  "slack_margin_h": 12,
+  "ci_ratio": 1.0,
+  "co2_t": 2053.314,
+  "co2_kg_per_task": 58.84,
+  "dvr": 0.0091,
+  "low_carbon_share": 0.419,
+  "util_std": 0.085,
+  "assigned": [
+   14630,
+   10650,
+   9614
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m12_r1.05",
+  "slack_margin_h": 12,
+  "ci_ratio": 1.05,
+  "co2_t": 2067.495,
+  "co2_kg_per_task": 59.02,
+  "dvr": 0.0052,
+  "low_carbon_share": 0.414,
+  "util_std": 0.081,
+  "assigned": [
+   14512,
+   10862,
+   9656
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m12_r1.1",
+  "slack_margin_h": 12,
+  "ci_ratio": 1.1,
+  "co2_t": 2066.348,
+  "co2_kg_per_task": 58.86,
+  "dvr": 0.003,
+  "low_carbon_share": 0.423,
+  "util_std": 0.092,
+  "assigned": [
+   14861,
+   11110,
+   9138
+  ],
+  "n_tasks": 35213
+ },
+ {
+  "seed": 4,
+  "policy": "deferral_m12_r1.2",
+  "slack_margin_h": 12,
+  "ci_ratio": 1.2,
+  "co2_t": 2068.911,
+  "co2_kg_per_task": 58.88,
+  "dvr": 0.0022,
+  "low_carbon_share": 0.44,
+  "util_std": 0.102,
+  "assigned": [
+   15455,
+   10990,
+   8690
+  ],
+  "n_tasks": 35213
+ }
+]

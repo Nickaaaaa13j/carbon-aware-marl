@@ -1,0 +1,7 @@
+{
+ "co2_t": 8645.222,
+ "co2_kg_per_task": 32.919,
+ "transfer_t": 2.382,
+ "n_tasks": 262624,
+ "unmet_work_share": 0.00038
+}

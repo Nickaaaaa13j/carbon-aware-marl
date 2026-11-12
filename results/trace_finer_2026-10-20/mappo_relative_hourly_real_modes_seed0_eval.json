@@ -1,0 +1,104 @@
+{
+ "random": {
+  "co2_t": 1653.418,
+  "co2_kg_per_task": 19.59,
+  "dvr": 0.0013,
+  "low_carbon_share": 0.333,
+  "util_std": 0.005,
+  "assigned": [
+   28116,
+   28240,
+   28052
+  ],
+  "n_tasks": 84516,
+  "dvr_batch": 0.0022,
+  "dvr_interactive": 0.0004,
+  "transfer_t": 3.925,
+  "moved": 28289
+ },
+ "round_robin": {
+  "co2_t": 1645.728,
+  "co2_kg_per_task": 19.49,
+  "dvr": 0.001,
+  "low_carbon_share": 0.334,
+  "util_std": 0.004,
+  "assigned": [
+   28209,
+   28107,
+   28116
+  ],
+  "n_tasks": 84516,
+  "dvr_batch": 0.0016,
+  "dvr_interactive": 0.0004,
+  "transfer_t": 3.962,
+  "moved": 28628
+ },
+ "carbon_greedy": {
+  "co2_t": 1468.043,
+  "co2_kg_per_task": 17.38,
+  "dvr": 0.0006,
+  "low_carbon_share": 0.492,
+  "util_std": 0.168,
+  "assigned": [
+   41592,
+   22161,
+   20710
+  ],
+  "n_tasks": 84516,
+  "dvr_batch": 0.0007,
+  "dvr_interactive": 0.0005,
+  "transfer_t": 1.891,
+  "moved": 18014
+ },
+ "deferral_greedy": {
+  "co2_t": 1524.095,
+  "co2_kg_per_task": 18.06,
+  "dvr": 0.0013,
+  "low_carbon_share": 0.412,
+  "util_std": 0.087,
+  "assigned": [
+   34817,
+   25022,
+   24571
+  ],
+  "n_tasks": 84516,
+  "dvr_batch": 0.0022,
+  "dvr_interactive": 0.0003,
+  "transfer_t": 2.882,
+  "moved": 23487
+ },
+ "forecast_deferral": {
+  "co2_t": 1517.957,
+  "co2_kg_per_task": 17.98,
+  "dvr": 0.0009,
+  "low_carbon_share": 0.431,
+  "util_std": 0.104,
+  "assigned": [
+   36415,
+   25246,
+   22779
+  ],
+  "n_tasks": 84516,
+  "dvr_batch": 0.0013,
+  "dvr_interactive": 0.0005,
+  "transfer_t": 2.603,
+  "moved": 22253
+ },
+ "mappo": {
+  "co2_t": 1468.043,
+  "co2_kg_per_task": 17.38,
+  "dvr": 0.0006,
+  "low_carbon_share": null,
+  "util_std": 0.168,
+  "assigned": [
+   41592,
+   22161,
+   20710
+  ],
+  "n_tasks": 84516,
+  "dvr_batch": 0.0007,
+  "dvr_interactive": 0.0005,
+  "transfer_t": 1.891,
+  "moved": 18014
+ }
+}

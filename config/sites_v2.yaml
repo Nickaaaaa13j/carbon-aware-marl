@@ -1,0 +1,61 @@
+# 3拠点の設定。座標・観測所・系統(BA)はここだけで管理する。
+year: 2023            # 取得する暦年(UTC 1時間ステップ、8,760時間)
+
+pv:                   # PV出力 = A × η × GHI × PR
+  area_m2: 50000
+  efficiency: 0.20
+  performance_ratio: 0.80
+
+wind:
+  turbine_type: "V90/2000"   # windpowerlib(oedb)のVestas V90-2MW
+  n_turbines: 3              # プロトタイプの最大6.02MW(=3台分)に合わせた
+  cut_out_ms: 25.0
+
+hydro:                # P = ρ g Q H η。DCが使える分は dc_share 倍
+  rho: 1000
+  g: 9.81
+  efficiency: 0.85
+  dc_share: 0.005     # プロトタイプの hydro_power_dc_mw / hydro_power_mw と同じ比率
+
+sites:
+  # 2026-10-17 差し替え: 季節で最も低炭素な拠点が入れ替わる組(EIA-930 2023・2024年で確認)
+  #   春〜初夏(融雪期)は水力のAVA、晴れた日中はCISO(太陽光)、秋冬は原子力の多いDUKが最も低炭素になりやすい
+  DC1:
+    name: "Spokane, WA"
+    lat: 47.658
+    lon: -117.426
+    usgs_site: "12422500"   # Spokane River at Spokane, WA
+    head_m: 50
+    eia_ba: "AVA"           # Avista(水力 約47%)
+    pue: 1.20
+  DC2:
+    name: "Santa Clara, CA"
+    lat: 37.354
+    lon: -121.955
+    usgs_site: "11446500"   # American River at Fair Oaks, CA(Folsom ダム下流)
+    head_m: 100
+    eia_ba: "CISO"          # CAISO
+    pue: 1.40
+  DC3:
+    name: "Charlotte, NC"
+    lat: 35.227
+    lon: -80.843
+    usgs_site: "02146000"   # Catawba River near Rock Hill, SC
+    head_m: 30
+    eia_ba: "DUK"           # Duke Energy Carolinas(原子力が多い)
+    pue: 1.30
+
+# 電源別の排出係数 [gCO2eq/kWh]。IPCC AR5 WG3 Annex III のライフサイクル中央値
+# (Electricity Maps の既定値と同系統)。値の出典は論文執筆時に再確認すること。
+emission_factors:
+  COL: 820   # 石炭
+  NG: 490    # 天然ガス
+  OIL: 650   # 石油
+  NUC: 12    # 原子力
+  WAT: 24    # 水力
+  WND: 11    # 風力
+  SUN: 45    # 太陽光(実用規模48、屋根置き41の中間)
+  GEO: 38    # 地熱
+  OTH: 700   # その他(保守的に高め)
+  UNK: 700   # 不明
+  # 蓄電(BAT, PS, SNB)は発電源ではないので計算から除く

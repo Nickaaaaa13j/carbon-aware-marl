@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.npz
+*.npy
+data/processed/trace_alibaba2018_jobs.csv

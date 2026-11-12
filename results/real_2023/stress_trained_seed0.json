@@ -1,0 +1,162 @@
+{
+ "normal": {
+  "round_robin": {
+   "co2_kg_per_task": 64.81,
+   "co2_t": 1959.5,
+   "dvr": 0.0001,
+   "assigned": [
+    10134,
+    9948,
+    10153
+   ]
+  },
+  "carbon_greedy": {
+   "co2_kg_per_task": 56.87,
+   "co2_t": 1719.6,
+   "dvr": 0.0,
+   "assigned": [
+    16309,
+    9215,
+    4714
+   ]
+  },
+  "mappo": {
+   "co2_kg_per_task": 56.58,
+   "co2_t": 1693.9,
+   "dvr": 0.01,
+   "assigned": [
+    17000,
+    9185,
+    3752
+   ]
+  }
+ },
+ "spike": {
+  "round_robin": {
+   "co2_kg_per_task": 64.32,
+   "co2_t": 1996.9,
+   "dvr": 0.0236,
+   "assigned": [
+    10348,
+    10301,
+    10399
+   ]
+  },
+  "carbon_greedy": {
+   "co2_kg_per_task": 57.38,
+   "co2_t": 1780.8,
+   "dvr": 0.024,
+   "assigned": [
+    15962,
+    9839,
+    5232
+   ]
+  },
+  "mappo": {
+   "co2_kg_per_task": 56.68,
+   "co2_t": 1742.7,
+   "dvr": 0.033,
+   "assigned": [
+    17072,
+    9517,
+    4158
+   ]
+  }
+ },
+ "outage_dc1": {
+  "round_robin": {
+   "co2_kg_per_task": 65.59,
+   "co2_t": 1980.2,
+   "dvr": 0.0016,
+   "assigned": [
+    9552,
+    10341,
+    10297
+   ]
+  },
+  "carbon_greedy": {
+   "co2_kg_per_task": 58.05,
+   "co2_t": 1753.6,
+   "dvr": 0.001,
+   "assigned": [
+    15460,
+    9527,
+    5221
+   ]
+  },
+  "mappo": {
+   "co2_kg_per_task": 57.55,
+   "co2_t": 1717.4,
+   "dvr": 0.0131,
+   "assigned": [
+    16091,
+    9561,
+    4189
+   ]
+  }
+ },
+ "res_drop": {
+  "round_robin": {
+   "co2_kg_per_task": 66.49,
+   "co2_t": 2010.3,
+   "dvr": 0.0001,
+   "assigned": [
+    10134,
+    9948,
+    10153
+   ]
+  },
+  "carbon_greedy": {
+   "co2_kg_per_task": 58.37,
+   "co2_t": 1764.9,
+   "dvr": 0.0,
+   "assigned": [
+    16309,
+    9215,
+    4714
+   ]
+  },
+  "mappo": {
+   "co2_kg_per_task": 58.16,
+   "co2_t": 1741.1,
+   "dvr": 0.01,
+   "assigned": [
+    17000,
+    9185,
+    3752
+   ]
+  }
+ },
+ "spike+outage_dc1": {
+  "round_robin": {
+   "co2_kg_per_task": 65.63,
+   "co2_t": 1997.0,
+   "dvr": 0.043,
+   "assigned": [
+    9726,
+    10410,
+    10293
+   ]
+  },
+  "carbon_greedy": {
+   "co2_kg_per_task": 58.29,
+   "co2_t": 1771.4,
+   "dvr": 0.0442,
+   "assigned": [
+    15277,
+    9882,
+    5231
+   ]
+  },
+  "mappo": {
+   "co2_kg_per_task": 57.47,
+   "co2_t": 1734.2,
+   "dvr": 0.0509,
+   "assigned": [
+    16168,
+    9703,
+    4306
+   ]
+  }
+ }
+}
